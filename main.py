@@ -7,6 +7,8 @@ the instant it landed, with at most one sentence of context before it,
 microphone in hand, where the speaker's mouth settles an old score
 before the thought can stop it. A reader who was not there should be
 able to see the coffin, the mourners, and the silence that follows.
+The regret is the joke: he wins the argument at the exact moment
+winning it becomes the worst thing he has ever said in public.
 """
 
 import os
